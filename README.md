@@ -24,7 +24,6 @@ I enjoy turning messy, multi-source data into systems people can trust—from in
 | Project | What it does |
 | --- | --- |
 | [Real Estate Record Linkage](https://github.com/Seifo321/Real-Estate-Record-Linkage) | dbt models and Splink workflows for matching real-estate records |
-| [Banking Real-Time CDC](https://github.com/Seifo321/banking-real-time-cdc) | Simulated transaction CDC pipeline with PostgreSQL, Snowflake, dbt, and Prefect |
 | [Northwind ETL Pipeline](https://github.com/Seifo321/Northwind-ETL-pipeline) | End-to-end ETL into a dimensional warehouse |
 | [Microsoft Data Engineer Project](https://github.com/Seifo321/Microsoft-Data-Engineer-Project) | Azure-based ETL and data-warehouse project |
 
